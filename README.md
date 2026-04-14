@@ -1,0 +1,1 @@
+This project implements a communication protocol to connect multiple systems with a central server using EULYNX, a subset of the RaSTA protocol. It captures user input from a UI, processes the data, and transmits it to hardware devices via a USB interface. The system ensures reliable and structured data exchange between software and hardware components.
